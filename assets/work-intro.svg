@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="205" viewBox="0 0 1000 205" role="img" aria-labelledby="title desc">
+  <title id="title">Eddie Lee · 이희용 · Software Engineer</title>
+  <desc id="desc">I build software to make everyday life a little better.</desc>
+  <style>
+    @keyframes type-line {
+      0% { width: 0; animation-timing-function: steps(55, end); }
+      40% { width: 577.5px; animation-timing-function: linear; }
+      100% { width: 577.5px; }
+    }
+    @keyframes move-caret {
+      0% { transform: translateX(0); animation-timing-function: steps(55, end); }
+      40% { transform: translateX(577.5px); animation-timing-function: linear; }
+      100% { transform: translateX(577.5px); }
+    }
+    @keyframes blink-caret {
+      0%, 70%, 83%, 96%, 100% { opacity: 1; }
+      77%, 90% { opacity: 0; }
+    }
+    .line-clip { animation: type-line 8s infinite; }
+    .caret { transform-box: fill-box; transform-origin: left center; animation: move-caret 8s infinite, blink-caret 8s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .line-clip { animation: none; width: 577.5px; }
+      .caret { display: none; animation: none; }
+    }
+  </style>
+  <defs><clipPath id="line0" clipPathUnits="userSpaceOnUse"><rect class="line-clip" x="50" y="146" width="577.5" height="25"/></clipPath></defs>
+  <rect width="1000" height="205" fill="#24222D"/>
+  <text x="50" y="87" fill="#FCFAF6" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="64" font-weight="700" letter-spacing="-2.8">Eddie Lee<tspan dx="12" font-size="21" font-weight="500" letter-spacing="0">이희용</tspan></text>
+  <text x="50" y="123" fill="#CAC4D4" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="500">Software Engineer</text>
+  <g fill="#CAC4D4"><text x="50" y="165" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17.5px" textLength="577.5" lengthAdjust="spacingAndGlyphs" clip-path="url(#line0)">I build software to make everyday life a little better.</text><rect class="caret" x="50" y="147.5" width="2" height="17.5" rx="1" fill="#CAC4D4"/></g>
+</svg>

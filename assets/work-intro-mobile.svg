@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="196" viewBox="0 0 440 196" role="img" aria-labelledby="title desc">
+  <title id="title">Eddie Lee · 이희용 · Software Engineer</title>
+  <desc id="desc">I build software to make everyday life a little better.</desc>
+  <style>
+    @keyframes type-first {
+      0% { width: 0; animation-timing-function: steps(24, end); }
+      17.4545% { width: 237.6px; animation-timing-function: linear; }
+      100% { width: 237.6px; }
+    }
+    @keyframes type-second {
+      0%, 18.1818% { width: 0; animation-timing-function: steps(30, end); }
+      40% { width: 297px; animation-timing-function: linear; }
+      100% { width: 297px; }
+    }
+    @keyframes move-caret {
+      0% { transform: translate(0, 0); animation-timing-function: steps(24, end); }
+      17.4545% { transform: translate(237.6px, 0); animation-timing-function: steps(1, end); }
+      18.1818% { transform: translate(0, 21px); animation-timing-function: steps(30, end); }
+      40% { transform: translate(297px, 21px); animation-timing-function: linear; }
+      100% { transform: translate(297px, 21px); }
+    }
+    @keyframes blink-caret {
+      0%, 70%, 83%, 96%, 100% { opacity: 1; }
+      77%, 90% { opacity: 0; }
+    }
+    .line-clip.first { animation: type-first 8s infinite; }
+    .line-clip.second { animation: type-second 8s infinite; }
+    .caret { animation: move-caret 8s infinite, blink-caret 8s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .line-clip.first, .line-clip.second { animation: none; }
+      .caret { display: none; animation: none; }
+    }
+  </style>
+  <defs><clipPath id="line0" clipPathUnits="userSpaceOnUse"><rect class="line-clip first" x="24" y="125.9" width="237.6" height="22.5"/></clipPath><clipPath id="line1" clipPathUnits="userSpaceOnUse"><rect class="line-clip second" x="24" y="146.9" width="297" height="22.5"/></clipPath></defs>
+  <rect width="440" height="196" fill="#24222D"/>
+  <text x="24" y="68" fill="#FCFAF6" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="49" font-weight="700" letter-spacing="-2.1">Eddie Lee<tspan dx="9" font-size="18" font-weight="500" letter-spacing="0">이희용</tspan></text>
+  <text x="24" y="101" fill="#CAC4D4" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="20" font-weight="500">Software Engineer</text>
+  <g fill="#CAC4D4"><text x="24" y="143" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5px" textLength="237.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#line0)">I build software to make</text><text x="24" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5px" textLength="297" lengthAdjust="spacingAndGlyphs" clip-path="url(#line1)">everyday life a little better.</text><rect class="caret" x="24" y="126.8" width="2" height="16.5" rx="1" fill="#CAC4D4"/></g>
+</svg>
