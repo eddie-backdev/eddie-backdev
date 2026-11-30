@@ -1,0 +1,7 @@
+<svg id="light" xmlns="http://www.w3.org/2000/svg" width="1000" height="84" viewBox="0 0 1000 84" role="img" aria-labelledby="heading-title">
+  <title id="heading-title">Latest Posts</title>
+  <rect width="1000" height="84" fill="#24222D" />
+  <text x="50" y="62" fill="#FCFAF6" font-family="system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="24" font-weight="650">Latest Posts</text>
+  <path d="M50 76H950" stroke="#514D5F" stroke-width="1" />
+  <style>:root:target { rect { fill: #F8F8FC; } text { fill: #252332; } path { stroke: #DAD8E4; } }</style>
+</svg>

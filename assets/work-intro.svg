@@ -1,8 +1,61 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="205" viewBox="0 0 1000 205" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="205" viewBox="0 0 1000 205" role="img" aria-labelledby="title desc" id="light">
+<style>
+  :root:target {
+    [fill="#24222D"] { fill: #F8F8FC; }
+    [fill="#2C2C3B"] { fill: #EAE9F1; }
+    [fill="#2E3041"] { fill: #E7E6EE; }
+    [fill="#303143"] { fill: #E4E3EC; }
+    [fill="#323345"] { fill: #E1E0E9; }
+    [fill="#353648"] { fill: #DCDBE6; }
+    [fill="#393A4E"] { fill: #D8D7E3; }
+    [fill="#3D3F53"] { fill: #D4D4E0; }
+    [fill="#404054"] { fill: #D1D1DE; }
+    [fill="#414257"] { fill: #D2D2DF; }
+    [fill="#47485d"] { fill: #C9CAD8; }
+    [fill="#555468"] { fill: #555367; }
+    [fill="#5b5a70"] { fill: #9B99AA; }
+    [fill="#5c5869"] { fill: #908E9F; }
+    [fill="#716e83"] { fill: #777487; }
+    [fill="#888296"] { fill: #777487; }
+    [fill="#91ABC1"] { fill: #526F85; }
+    [fill="#9c92a0"] { fill: #756E80; }
+    [fill="#a295a1"] { fill: #786D7B; }
+    [fill="#ba8a85"] { fill: #905754; }
+    [fill="#c79a92"] { fill: #8B5D57; }
+    [fill="#C8BFFF"] { fill: #6253AA; }
+    [fill="#CAC4D4"] { fill: #555367; }
+    [fill="#d5a778"] { fill: #86663F; }
+    [fill="#daba98"] { fill: #806B56; }
+    [fill="#FCFAF6"] { fill: #252332; }
+    [stop-color="#24222D"] { stop-color: #F8F8FC; }
+    [stop-color="#2f3044"] { stop-color: #E6E5ED; }
+    [stop-color="#343449"] { stop-color: #DEDEE8; }
+    [stop-color="#353448"] { stop-color: #DDDEE8; }
+    [stop-color="#41405A"] { stop-color: #ECEAF5; }
+    [stop-color="#424358"] { stop-color: #D0D0DE; }
+    [stop-color="#444365"] { stop-color: #6253AA; }
+    [stop-color="#44465c"] { stop-color: #CDCEDB; }
+    [stop-color="#55566b"] { stop-color: #AAA8B8; }
+    [stop-color="#a49bab"] { stop-color: #716D7D; }
+    [stop-color="#c3a395"] { stop-color: #80665C; }
+    [stroke="#657592"] { stroke: #6C7895; }
+    [stroke="#8b91aa"] { stroke: #66718B; }
+    [stroke="#9692a1"] { stroke: #696677; }
+    [stroke="#a19aa5"] { stroke: #6D6878; }
+    [stroke="#a398a0"] { stroke: #7D7180; }
+    [stroke="#a39baa"] { stroke: #757181; }
+    [stroke="#ae9186"] { stroke: #865E55; }
+    [stroke="#bdaba7"] { stroke: #76645F; }
+    [stroke="#c2a086"] { stroke: #806647; }
+  }
+</style>
+
+
   <title id="title">Eddie Lee · 이희용 · Software Engineer</title>
   <desc id="desc">I build software to make everyday life a little better.</desc>
-  <style>
+    <g clip-path="url(#intro-rounded-corners)">
+<style>
       @media (prefers-reduced-motion: no-preference) {
         @keyframes motto-line-1 { 0% { width: 158.4px } 5% { width: 158.4px; animation-timing-function: steps(8,end) } 10.4167%, 30.83%, 100% { width: 237.6px } }
         @keyframes motto-line-2 { 0%, 10.416% { width: 0 } 10.417% { width: 0; animation-timing-function: steps(30,end) } 30.83%, 100% { width: 297px } }
@@ -17,7 +70,7 @@
       }
       @media (prefers-reduced-motion: reduce) { .line-clip { animation:none } .caret { display:none; animation:none } }
     </style>
-  <defs><clipPath id="line0" clipPathUnits="userSpaceOnUse"><rect class="line-clip" x="50" y="146" width="577.5" height="25" /></clipPath><linearGradient id="code-atmosphere-mask-desktop-fade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0"><stop offset="0%" stop-color="#fff" stop-opacity="0" /><stop offset="34%" stop-color="#fff" stop-opacity="0" /><stop offset="45%" stop-color="#fff" stop-opacity="0.055" /><stop offset="60%" stop-color="#fff" stop-opacity="0.14" /><stop offset="80%" stop-color="#fff" stop-opacity="0.22" /><stop offset="100%" stop-color="#fff" stop-opacity="0.16" /></linearGradient><mask id="code-atmosphere-mask-desktop" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="1000" height="205" mask-type="luminance"><rect x="0" y="0" width="1000" height="205" fill="url(#code-atmosphere-mask-desktop-fade)" /><ellipse cx="323" cy="156" rx="427" ry="48" fill="url(#amb-foreground-veil)" /></mask><radialGradient id="amb-foreground-veil"><stop offset="0" stop-color="#000" stop-opacity="1" /><stop offset="0.66" stop-color="#000" stop-opacity="1" /><stop offset="0.85" stop-color="#000" stop-opacity="0.6" /><stop offset="1" stop-color="#000" stop-opacity="0" /></radialGradient></defs>
+  <defs><clipPath id="intro-rounded-corners" clipPathUnits="userSpaceOnUse"><path d="M 22 0 H 978 A 22 22 0 0 1 1000 22 V 205 H 0 V 22 A 22 22 0 0 1 22 0 Z" /></clipPath><clipPath id="line0" clipPathUnits="userSpaceOnUse"><rect class="line-clip" x="50" y="146" width="577.5" height="25" /></clipPath><linearGradient id="code-atmosphere-mask-desktop-fade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0"><stop offset="0%" stop-color="#fff" stop-opacity="0" /><stop offset="34%" stop-color="#fff" stop-opacity="0" /><stop offset="45%" stop-color="#fff" stop-opacity="0.055" /><stop offset="60%" stop-color="#fff" stop-opacity="0.14" /><stop offset="80%" stop-color="#fff" stop-opacity="0.22" /><stop offset="100%" stop-color="#fff" stop-opacity="0.16" /></linearGradient><mask id="code-atmosphere-mask-desktop" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="1000" height="205" mask-type="luminance"><rect x="0" y="0" width="1000" height="205" fill="url(#code-atmosphere-mask-desktop-fade)" /><ellipse cx="323" cy="156" rx="427" ry="48" fill="url(#amb-foreground-veil)" /></mask><radialGradient id="amb-foreground-veil"><stop offset="0" stop-color="#000" stop-opacity="1" /><stop offset="0.66" stop-color="#000" stop-opacity="1" /><stop offset="0.85" stop-color="#000" stop-opacity="0.6" /><stop offset="1" stop-color="#000" stop-opacity="0" /></radialGradient></defs>
   <rect width="1000" height="205" fill="#24222D" />
   <g id="name-backdrop" aria-hidden="true">
 <defs>
@@ -116,4 +169,5 @@
             }</style></defs><style>.amb-caret{opacity:0} @media(prefers-reduced-motion:no-preference){@keyframes amb-rest{0%,88%{opacity:1}99%,100%{opacity:0}}.amb-writing{animation:amb-rest 12s ease-in-out infinite}}</style><g transform="translate(0 16) rotate(-2 680 102.5)" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16.5"><g transform="translate(0 -0.0)"><text x="468" y="27" textLength="326.7" lengthAdjust="spacingAndGlyphs" fill="#CAC4D4">return gradesByContext.entrySet()</text></g><g transform="translate(0 -1.4)"><text x="494.4" y="56.5" textLength="89.1" lengthAdjust="spacingAndGlyphs" fill="#91ABC1">.stream()</text></g><g transform="translate(0 -2.8)"><text x="494.4" y="86" textLength="326.7" lengthAdjust="spacingAndGlyphs" fill="#CAC4D4">.filter(entry -&gt; entry.getValue()</text></g><g transform="translate(0 -4.2)"><text x="520.8" y="115.5" textLength="287.1" lengthAdjust="spacingAndGlyphs" fill="#C8BFFF">.containsAll(requiredGrades))</text></g><g transform="translate(0 -5.6)"><text class="amb-writing" x="494.4" y="145" textLength="227.7" lengthAdjust="spacingAndGlyphs" fill="#CAC4D4" clip-path="url(#amb-clip-4)">.map(Map.Entry::getKey)</text></g><g transform="translate(0 -7.0)"><text class="amb-writing" x="494.4" y="174.5" textLength="405.9" lengthAdjust="spacingAndGlyphs" fill="#91ABC1" clip-path="url(#amb-clip-5)">.collect(Collectors.toUnmodifiableSet());</text></g><g transform="translate(0 -5.6)"><rect class="amb-caret amb-caret-4" x="494.4" y="130.5" width="1.2" height="16.5" fill="#C8BFFF" /></g><g transform="translate(0 -7.0)"><rect class="amb-caret amb-caret-5" x="494.4" y="160" width="1.2" height="16.5" fill="#C8BFFF" /></g></g></g><text x="50" y="87" fill="#FCFAF6" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="64" font-weight="700" letter-spacing="-2.8">Eddie Lee<tspan dx="12" font-size="21" font-weight="500" letter-spacing="0">이희용</tspan></text>
   <text x="50" y="123" fill="#CAC4D4" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="500">Software Engineer</text>
   <g fill="#CAC4D4"><text x="50" y="165" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17.5px" textLength="577.5" lengthAdjust="spacingAndGlyphs" clip-path="url(#line0)">I build software to make everyday life a little better.</text><rect class="caret" x="50" y="147.5" width="2" height="17.5" rx="1" fill="#CAC4D4" /></g>
+  </g>
 </svg>

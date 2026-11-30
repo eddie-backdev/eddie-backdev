@@ -1,8 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="220" height="77" viewBox="0 0 220 77" role="img">
+<svg id="light" xmlns="http://www.w3.org/2000/svg" width="220" height="136" viewBox="0 0 220 136" role="img">
   <title>Email</title>
   <rect width="100%" height="100%" fill="#24222D"/>
+  <path d="M24 67H220" fill="none" stroke="#514D5F" stroke-width="1"/>
   <g font-family="system-ui, -apple-system, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
-    <g transform="translate(24 23) scale(1.08333)" fill="#FCFAF6"><g fill="none" stroke="#FCFAF6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3.5 6 8.5 6.5L20.5 6"/></g></g>
-    <text x="60" y="40" fill="#FCFAF6" font-size="20" font-weight="605">Email</text>
+    <text x="24" y="52" fill="#FCFAF6" font-size="21" font-weight="650">Contact</text>
+    <g transform="translate(24 101) scale(1.08333)" fill="#FCFAF6"><g fill="none" stroke="#FCFAF6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3.5 6 8.5 6.5L20.5 6"/></g></g>
+    <text x="60" y="122" fill="#FCFAF6" font-size="20" font-weight="605">Email</text>
   </g>
+  <style>:root:target {
+      &amp; > rect:first-of-type { fill: #F8F8FC; }
+      text { fill: #252332; }
+      g[transform] > g { fill: none; stroke: #6253AA; }
+      g > text:nth-of-type(3) { fill: #555367; }
+      path[stroke="#514D5F"] { stroke: #DAD8E4; }
+    }</style>
 </svg>

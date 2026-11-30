@@ -1,0 +1,4 @@
+<svg id="light" xmlns="http://www.w3.org/2000/svg" width="1000" height="22" viewBox="0 0 1000 22" aria-hidden="true">
+  <path d="M 0 0 H 1000 A 22 22 0 0 1 978 22 H 22 A 22 22 0 0 1 0 0 Z" fill="#24222D" />
+  <style>:root:target { path { fill: #F8F8FC; } }</style>
+</svg>

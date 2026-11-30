@@ -1,9 +1,24 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="812" viewBox="0 0 440 812" role="img" aria-labelledby="title desc" class="mobile">
+<svg id="light" xmlns="http://www.w3.org/2000/svg" width="440" height="812" viewBox="0 0 440 812" role="img" aria-labelledby="title desc" class="mobile">
   <title id="title">Tech Stack &amp; Interests</title>
   <desc id="desc">Server, Web &amp; Mobile: Java, Spring Boot, TypeScript, Node.js, Next.js, React Native. Databases &amp; Search: PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, RAG. Infrastructure: AWS, OCI, Docker, Kubernetes, Kafka, GitHub Actions.</desc>
   <rect width="100%" height="100%" fill="#24222D" />
-  <style>text{font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}.title{font-size:24px;font-weight:650;fill:#FCFAF6}.section{font-size:15px;font-weight:650;fill:#D2CEDB}.cap{font-size:14.5px;font-weight:440;fill:#CECBD6}.mobile .cap{font-size:16px;font-weight:420}.well{stroke-width:1}.rule{stroke:#514D5F;stroke-width:1}</style>
+  <style>text{font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}.title{font-size:24px;font-weight:650;fill:#FCFAF6}.section{font-size:15px;font-weight:650;fill:#D2CEDB}.cap{font-size:14.5px;font-weight:440;fill:#CECBD6}.mobile .cap{font-size:16px;font-weight:420}.well{stroke-width:1}.rule{stroke:#514D5F;stroke-width:1}
+    :root:target {
+      &amp; > rect:first-of-type { fill: #F8F8FC; }
+      .title { fill: #252332; }
+      .section, .cap { fill: #555367; }
+      .rule { stroke: #DAD8E4; }
+      .tech-tile > .well { fill: #FFFFFF; stroke: #DAD8E4; stroke-opacity: 1; }
+      .tech-tile[aria-label="Elasticsearch"] path:first-child { fill: #252332; }
+      .tech-tile[aria-label="MySQL"] path { fill: #00758F; }
+      .tech-tile[aria-label="MongoDB"] path { fill: #00684A; }
+      .tech-tile[aria-label="React Native"] > svg > g { fill: #087E9B; }
+      .tech-tile[aria-label="RAG"] g { stroke: #6253AA; }
+      .tech-tile[aria-label="AWS"] path[fill="#FCFAF6"] { fill: #252332; }
+      .tech-tile[aria-label="Kafka"] path[fill="#E7E5F2"] { fill: #252332; }
+    }
+  </style>
   <text x="24" y="54" class="title">Tech Stack &amp; Interests</text>
   <path d="M24 68H416" class="rule" />
   <text x="24" y="115" class="section">Server, Web &amp; Mobile</text>
