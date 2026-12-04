@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 README = ROOT / "README.md"
 KST = ZoneInfo("Asia/Seoul")
 USER_AGENT = "Mozilla/5.0 (compatible; profile reader/1.0)"
+RAW_ASSET_ROOT = "https://raw.githubusercontent.com/eddie-backdev/eddie-backdev/main/"
 FEEDS = (
     {
         "key": "tech",
@@ -110,8 +111,8 @@ def _replace_row(readme: str, key: str, source: str, title: str, date: str, link
     if len(matches) != 1:
         raise ValueError(f"Expected one README row containing assets/{desktop_name}; found {len(matches)}")
     picture = themed_picture(
-        f"assets/{desktop_name}?v={desktop_version}",
-        [(MOBILE, f"assets/{mobile_name}?v={mobile_version}")],
+        f"{RAW_ASSET_ROOT}assets/{desktop_name}?v={desktop_version}",
+        [(MOBILE, f"{RAW_ASSET_ROOT}assets/{mobile_name}?v={mobile_version}")],
         f"{source} · {title} · {date}",
     )
     row = f"[{picture}][latest-{key}]"
