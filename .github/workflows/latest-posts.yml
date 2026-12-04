@@ -2,7 +2,7 @@ name: Update latest posts
 
 on:
   schedule:
-    - cron: '9,19,29,39,49,59 * * * *'
+    - cron: '7-57/10 * * * *'
   workflow_dispatch:
 
 permissions:
