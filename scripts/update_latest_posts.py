@@ -3,6 +3,7 @@
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from hashlib import sha256
+from html import unescape
 from pathlib import Path
 import re
 import tempfile
@@ -45,7 +46,7 @@ def _fetch_latest(config: dict) -> tuple[str, str, str, list[str]]:
     now = datetime.now(timezone.utc)
     candidates = []
     for item in root.findall("./channel/item"):
-        title = " ".join((item.findtext("title") or "").split())
+        title = " ".join(unescape(item.findtext("title") or "").split())
         link = (item.findtext("link") or "").strip()
         raw_date = (item.findtext("pubDate") or "").strip()
         if not title or not link or not raw_date:
